@@ -1,0 +1,33 @@
+name: app_manager
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_slidable: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/back.png
+    - images/settings.png
+
+  fonts:
+    - family: Batman
+      fonts:
+        - asset: fonts/batmfa__.ttf
+          weight: 700
+        - asset: fonts/batmfo__.ttf
+          weight: 700
